@@ -8,7 +8,25 @@
        If the framework is not installed, the installation software prints an error message. 
        See Installing the .NET Framework (msdn.microsoft.com/en-us/library/5a4x27ek(v=vs.110).aspx).
      - You must have a Microsoft C compiler installed on the development computer.    
-       (See Command-Line C Compiler Configuration)    [[https://kr.mathworks.com/help/xpc/ug/configuring-host-computer-c-compiler.html]]
+       (See Command-Line C Compiler Configuration)   
+
+     ### Command-Line C Compiler Configuration   
+      [[https://kr.mathworks.com/help/xpc/ug/configuring-host-computer-c-compiler.html]]   
+       The command **mex -setup** sets the default compiler for Simulink® Real-Time™ build.   
+       Use **slrtsetCC -setup** only if you require different compilers for MEX and Simulink Real-Time.
+
+      -  **>> slrtsetCC setup**
+        - Select your compiler for Simulink Real-Time.
+           - [1] Microsoft Visual C++ Compilers 2008 Professional Edition (SP1) in 
+              - c:\Program Files (x86)\Microsoft Visual Studio 9.0
+           - [2] Microsoft Visual C++ Compilers 2010 Professional in 
+              - C:\Program Files (x86)\Microsoft Visual Studio 10.0
+           - [0] None
+           - Compiler:
+              - Compiler: Microsoft Visual C++ Compilers 2010 Professional
+              - Location: C:\Program Files (x86)\Microsoft Visual Studio 10.0
+           - Are these correct [y]/n?   
+        - Type y or press Enter.
 
 ## 2. Development PC Communication Setup
  -  Ethernet port to use Internet Protocol Version 4 (TCP/IPv4) only. 
