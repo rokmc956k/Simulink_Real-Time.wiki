@@ -1,52 +1,28 @@
 ## Table Of Contents   
- - [[Home]]
- - [Q-Learning](#Q-Learning)
- - [Value-based](#Value-based)  
- - [PG](#PG)
- - [Inverse Reinforcement Learning](#Inverse_Reinforcement_Learning)
- - [urdf-sdf converter](#urdf-sdf-converter)
+ - [System_Requirments](#System_Requirments)
+ - [System_Setup](#System_Setup)  
+ - [Using Standalone mode](#Using_Standalone_mode)
+ - [Data Logging](#Data_Logging)
  - [Additional Readings](#additional-readings)   
 
 
-## Q-Learning
-  [[sss]]
-
-## Value-based
-
-  - SARSA
-  - DQN
-  - DRQN (DQN + Recurrent Network)
-  - DDQN (Double DQN)
-  - Prioritized Replay
-  - Dueling DQN
-  - Multitask DQN (multi-environment DQN)
+## System_Requirments
+  - [[Hardware_requirements]]
+  - [[Software_requirements]]
 
 
-## PG
-
-  - AC
-  - A2C  (Advantage Actor-Critic) 
-  - A3C  (Asynchronous A2C / distributed A2C)
-  - ACER
-  - DDPG
-  - GAIL
-  - HER
-  - PPO (Proximal Policy Optimization) 
-  - TRPO
-  - REINFORCE
-  - SIL (Self-Imitation Learning) 
-  - PPOSIL (SIL with PPO)
+## System_Setup   
+  - [[Setting Up Development PC]]
+  - [[Setting Up Target PC]]
 
 
-## Inverse_Reinforcement_Learning
- 
-  - IRL
-  - Imatation Learning
-  - LfD
+## Using_Standalone_mode
+  - [[Setting Up Standalone mode]]
 
-   
+## Data_Logging
+  - [[Setting Up Data Logging]]
+
    
 ## References
 
- - https://github.com/kengz/SLM-Lab
- - https://github.com/kyungjaelee/Deep-Reinforcement-Learning# README
+ - https://github.com/agilityrobotics/agility-cassie-doc/wiki
