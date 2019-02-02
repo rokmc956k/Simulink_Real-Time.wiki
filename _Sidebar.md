@@ -7,8 +7,7 @@
 
 
 ## System_Requirments
-  - [[Hardware_requirements]]
-  - [[Software_requirements]]
+  - [[HW/SW_requirements]]
 
 
 ## System_Setup   
