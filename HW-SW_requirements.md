@@ -12,6 +12,7 @@
   - MATLAB 2017b
   - MATLAB Simulink
   - MATLAB Simulink Real-Time
+  - MATLAB Simulink Coder
   - Microsoft® .NET Framework 4.5 or later installed
   - Microsoft® Visual Studio 2017   
 
