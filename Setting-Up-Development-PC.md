@@ -12,10 +12,10 @@
 
      ### 1.2 Command-Line C Compiler Configuration   
       [[https://kr.mathworks.com/help/xpc/ug/configuring-host-computer-c-compiler.html]]   
-       The command **mex -setup** sets the default compiler for Simulink® Real-Time™ build.   
-       Use **slrtsetCC -setup** only if you require different compilers for MEX and Simulink Real-Time.
+       The command **``` mex -setup ```** sets the default compiler for Simulink® Real-Time™ build.   
+       Use **``` slrtsetCC -setup ```**  only if you require different compilers for MEX and Simulink Real-Time.
 
-      -  **>> slrtsetCC setup**
+      -  **``` >> slrtsetCC setup ```**
         - Select your compiler for Simulink Real-Time.
            - [1] Microsoft Visual C++ Compilers 2008 Professional Edition (SP1) in 
               - c:\Program Files (x86)\Microsoft Visual Studio 9.0
@@ -47,7 +47,7 @@
 
 
     ### 2.2 SLRT Explorer setting
-     - In the MATLAB® Command Window, type slrtexplr.
+     - In the MATLAB® Command Window, type **``` slrtexplr ```**
      - In the Targets pane, expand the target computer node.
      - On the toolbar, click the Target Properties button .
      - To add a node representing another target computer, in the Targets pane, click the Add Target button .
@@ -56,7 +56,9 @@
      - Set IP address to the IP address for your target computer (for example, 10.10.10.3).
      - Set Subnet mask to the subnet mask address of your LAN (for example, 255.255.255.0).
      - Set Port (optional) to a value greater than 20000 and less than 65536. This property is set by default to 22222
-     - If a gateway is required, set Gateway (optional) to the gateway required to access the target computer. This property is set by default to 255.255.255.255, which means that you do not use a gateway to connect to your target computer. If you connect your computers with a crossover cable, leave this property as 255.255.255.255.
+     - If a gateway is required, set Gateway (optional) to the gateway required to access the target computer. 
+       This property is set by default to 255.255.255.255, which means that you do not use a gateway to connect to your target computer. 
+       If you connect your computers with a crossover cable, leave this property as 255.255.255.255.
      - If you communicate with the target computer from within your LAN, do not change the default setting. If you communicate from a development computer within a LAN different from your target computer, define a gateway and enter its IP address here. In particular, create a gateway if you access the target computer via the Internet.
      - Select Bus type PCI.
      - For Target driver Auto (default).    
