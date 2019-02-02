@@ -35,7 +35,8 @@
      - On your development computer, from the Control Panel, navigate to Network and Sharing Center.
      - Click the Local Area Connection for the Ethernet adapter you are using. It is most likely listed as Unidentified network.
      - Click the Properties button.
-     - In the Networking pane, clear all check boxes.
+     - In the Networking pane, clear all check boxes.   
+      (Uncheck the Internet Protocol Version 6 (TCP/IPv6) checkbox to disable it)
      - Select the Internet Protocol Version 4 (TCP/IPv4) check box.
      - Click the Properties button.
      - To specify a static IP address of the form 10.x.x.x, select the Use the following IP address check box.
