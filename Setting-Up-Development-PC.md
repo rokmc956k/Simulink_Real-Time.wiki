@@ -10,7 +10,7 @@
      - You must have a Microsoft C compiler installed on the development computer.    
        (See Command-Line C Compiler Configuration)   
 
-     ### Command-Line C Compiler Configuration   
+     ### 1.2 Command-Line C Compiler Configuration   
       [[https://kr.mathworks.com/help/xpc/ug/configuring-host-computer-c-compiler.html]]   
        The command **mex -setup** sets the default compiler for Simulink® Real-Time™ build.   
        Use **slrtsetCC -setup** only if you require different compilers for MEX and Simulink Real-Time.
