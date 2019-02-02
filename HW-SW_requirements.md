@@ -13,7 +13,7 @@
   - MATLAB Simulink
   - MATLAB Simulink Real-Time
   - Microsoft® .NET Framework 4.5 or later installed
-
+  - Microsoft® Visual Studio 2017   
 
 
 ### Compatible EtherCAT cards for Simulink Real-Time
