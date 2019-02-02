@@ -8,7 +8,7 @@
        If the framework is not installed, the installation software prints an error message. 
        See Installing the .NET Framework (msdn.microsoft.com/en-us/library/5a4x27ek(v=vs.110).aspx).
      - You must have a Microsoft C compiler installed on the development computer.    
-       (See Command-Line C Compiler Configuration)[[https://kr.mathworks.com/help/xpc/ug/configuring-host-computer-c-compiler.html]]
+       (See Command-Line C Compiler Configuration)    [[https://kr.mathworks.com/help/xpc/ug/configuring-host-computer-c-compiler.html]]
 
 ## 2. Development PC Communication Setup
  -  Ethernet port to use Internet Protocol Version 4 (TCP/IPv4) only. 
