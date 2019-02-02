@@ -66,4 +66,4 @@
 
 
 #### Reference
-  - https://kr.mathworks.com/help/xpc/configuration-basics-1.html
+  - https://kr.mathworks.com/help/xpc/development-computer-setup.html
