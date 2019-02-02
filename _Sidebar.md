@@ -1,7 +1,7 @@
 ## Table Of Contents   
  - [System_Requirments](#System_Requirments)
  - [System_Setup](#System_Setup)  
- - [Using Standalone mode](#Using_Standalone_mode)
+ - [Standalone mode](#Standalone_mode)
  - [Data Logging](#Data_Logging)
  - [Additional Readings](#additional-readings)   
 
@@ -16,7 +16,7 @@
   - [[Setting Up Target PC]]
 
 
-## Using_Standalone_mode
+## Standalone_mode
   - [[Setting Up Standalone mode]]
 
 ## Data_Logging
